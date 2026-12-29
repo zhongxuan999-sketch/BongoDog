@@ -1,3 +1,23 @@
+# 🐶 BongoDog
+
+这是我的第一个 GitHub 开源实践项目。
+
+我希望通过学习和改造 BongoCat，
+制作一只属于自己的比格犬桌面宠物。
+
+## 🌱 我的探索计划
+
+- [x] 学习 GitHub 的基本操作
+- [x] Fork 第一个开源项目
+- [ ] 了解项目的代码结构
+- [ ] 制作比格犬模型
+- [ ] 在自己的 Mac 上运行桌宠
+
+## 💡 项目来源
+
+本项目基于 [BongoCat](https://github.com/ayangweb/BongoCat) 进行学习和探索，感谢原作者及所有贡献者。
+
+---
 ![BongoCat](https://socialify.git.ci/ayangweb/BongoCat/image?font=JetBrains+Mono&forks=1&issues=1&language=1&logo=https%3A%2F%2Fi0.hdslb.com%2Fbfs%2Fopenplatform%2F8b37066049da62a8e6d105363472ef72fe2e435b.png&name=1&owner=1&pattern=Brick+Wall&pulls=1&stargazers=1&theme=Auto)
 
 <div align="center">
